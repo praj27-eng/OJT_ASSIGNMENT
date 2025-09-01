@@ -1,0 +1,71 @@
+What is GitHub Copilot?
+-->  GitHub Copilot is an AI-powered coding assistant developed by GitHub and OpenAI. It helps developers write code 
+faster by providing intelligent suggestions directly in your IDE (like VS Code, JetBrains, or Neovim).
+
+Prerequisites
+1)A GitHub account (Free, Pro or Enterprise)
+2)A supported IDE like Visual Studio Code, JetBrains IDEs or Neovim.
+3)Familiarity with installing plugins or extensions in your preferred IDE
+
+
+Key Features:
+1)Code Suggestions: GitHub provides line by line or block level code suggestions. As you type it suggests completions for your code, saving you time and 
+                    reducing the need to reference documentation constantly.
+2)Function and Class Generation: GitHub Copilot can generate entire functions or classes based on brief descriptions or code snippets you provides. 
+                   For example if you give a comment like "Write a function to calculate the Fibonacci Sequence" prompts copilot to generate the corresponding function.
+3)Multi Language Support: It supports a wide range of programming languages including JavaScript, Python, Kotlin and More. While its effectiveness varies across languages, 
+                  it excels in popular languages with large codebases and libraries.
+4)Context Awareness: Copilot is context aware, meaning it generates suggestions that are based on the surrounding code and context in your file. 
+                  This ensures that suggestions align with existing variables, functions and imports helping you avoid code conflicts.
+
+Real-World Use Cases:
+1)Writing boilerplate code
+2)Generating unit tests
+3)Debugging and fixing bugs
+4)Translating code between languages
+5)Creating HTML/CSS templates
+6)Learning new programming concepts
+
+Setup:
+1)Install the GitHub Copilot plugin in your IDE.
+2)Sign in with your GitHub account.
+3)Enable Copilot and start coding!
+
+Common Issues and Troubleshooting
+1. Suggestions Not Appearing:
+Check Connection: Ensure you are signed in to GitHub and connected to the internet.
+Plugin Updates: Verify that the Copilot plugin is up to date in your IDE.
+2. Performance Issues
+Lag or Delay: Close unused files or restart your IDE to free up resources.
+Settings Optimization: Adjust Copilot settings to reduce the frequency or detail of suggestions if performance lags.
+3. Security and Privacy Concerns:
+Sensitive Data: Avoid using Copilot in projects containing sensitive or proprietary information. The model may inadvertently generate code that could lead 
+to security vulnerabilities.
+Code Review: Always review AI generated code for security issues before committing it to your project.
+
+GitHub Copilot: Pros and Cons
+Advantages:-
+1)Smart Code Suggestions: Uses AI trained on tons of code to give you clever, context-aware suggestions, speeding up your work and making it top-notch.
+2)Adapts to Your Style: Understands your code, comments, and function names instantly, like a coding buddy who matches your vibe.
+3)Cuts Down Mistakes: Helps dodge common bugs and typos, saving you time fixing errors and avoiding headaches in production.
+
+Disadvantages:-
+1)Misses Some Context: Copilot looks at code patterns but might not fully get your project’s unique needs, sometimes giving off-target or wrong code.
+2)Misses Some Context: Copilot looks at code patterns but might not fully get your project’s unique needs, sometimes giving off-target or wrong code.
+3)Don’t Lean Too Hard: Copilot’s there to help, not take over. Relying on it too much could skip over your own problem-solving skills.
+
+How are developers using GitHub Copilot?
+As GitHub Copilot capabilities continue to grow, developers are using it in a number of ways including:
+1)Getting code completion suggestions while they type in the IDE
+2)Asking Copilot Chat to explain how a section of code works
+3)Generating tests and helping to fix code that fails a given test
+4)Migrating code to a different language
+5)Refactoring existing code
+6)Explaining code you’re working with
+7)Using Copilot Extensions to work with other applications and tools in your tech stack (you can even build a custom one)
+8)Generating documentation to describe a set of changes in a pull request
+9)Remember to review and iterate on code.
+
+
+
+
